@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">CarrilloVictor_Register_Login_Layouts</string>
+    <string name="exercise_6">Exercise 6</string>
+    <string name="exercise_7">Exercise 7</string>
+    <string name="exercise_8">Exercise 8</string>
+    <string name="exercise_9">Exercise 9</string>
+    <string name="exercise_10">Exercise 10</string>
+    <string name="show_toast">Show Toast</string>
+    <string name="enter_text">Enter text</string>
+    <string name="linear_layout">Linear Layout</string>
+    <string name="relative_layout">Relative Layout</string>
+    <string name="constraint_layout">Constraint Layout</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="age">Age</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="send">Send</string>
+    <string name="login">Login</string>
+    <string name="confirm">Confirm</string>
+    <string name="registration_title">Matriculació</string>
+    <string name="subject_math">Math</string>
+    <string name="subject_science">Science</string>
+    <string name="subject_history">History</string>
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="horizontal_layout">Horizontal Layout</string>
+    <string name="vertical_layout">Vertical Layout</string>
+    <string name="button_1">Button 1</string>
+    <string name="button_2">Button 2</string>
+    <string name="button_3">Button 3</string>
+    <string name="registration_complete">Registre complet</string>
+</resources>
